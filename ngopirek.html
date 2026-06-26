@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ngopi Rek | Setiap Tegukan Punya Cerita</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&family=Caveat:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* CSS Styling */
+      :root {
+        --primary-blue: #1c5e9a;
+        --dark-bg: #111111;
+        --light-bg: #f4f6f8;
+        --accent-brown: #a06b42;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Poppins", sans-serif;
+        background-color: var(--light-bg);
+        color: #333;
+        line-height: 1.6;
+      }
+
+      /* Navbar */
+      header {
+        background-color: #fff;
+        padding: 20px 5%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: 800;
+        color: var(--dark-bg);
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        line-height: 1.1;
+      }
+
+      .logo span {
+        font-size: 12px;
+        font-weight: 400;
+        color: var(--primary-blue);
+        letter-spacing: 1px;
+      }
+
+      /* Hero Section */
+      .hero {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px 5%;
+        background: linear-gradient(135deg, #ffffff 0%, #e0eaf5 100%);
+        min-height: 85vh;
+      }
+
+      .hero-content {
+        flex: 1 1 400px;
+        padding-right: 30px;
+      }
+
+      .badge-new {
+        display: inline-block;
+        background-color: var(--primary-blue);
+        color: white;
+        font-weight: bold;
+        padding: 5px 15px;
+        border-radius: 20px;
+        margin-bottom: 15px;
+        transform: rotate(-3deg);
+      }
+
+      .hero h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        color: var(--dark-bg);
+        line-height: 1.1;
+        margin-bottom: 10px;
+      }
+
+      .hero h1 span {
+        color: var(--primary-blue);
+      }
+
+      .tagline {
+        font-family: "Caveat", cursive;
+        font-size: 2rem;
+        color: var(--accent-brown);
+        margin-bottom: 20px;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+        margin-bottom: 30px;
+        color: #555;
+      }
+
+      .price-tag {
+        font-size: 1.5rem;
+        font-weight: 600;
+        margin-bottom: 30px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      .price-tag .amount {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: var(--dark-bg);
+        background: #fff;
+        padding: 10px 20px;
+        border-radius: 10px;
+        box-shadow: 4px 4px 0px var(--primary-blue);
+      }
+
+      .btn-order {
+        display: inline-block;
+        background-color: var(--dark-bg);
+        color: white;
+        text-decoration: none;
+        padding: 15px 40px;
+        font-size: 1.1rem;
+        font-weight: bold;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+      }
+
+      .btn-order:hover {
+        background-color: var(--primary-blue);
+        transform: translateY(-3px);
+      }
+
+      /* Hero Image */
+      .hero-image {
+        flex: 1 1 400px;
+        text-align: center;
+        position: relative;
+      }
+
+      .hero-image img {
+        max-width: 100%;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        transform: rotate(2deg);
+        transition: transform 0.3s ease;
+      }
+
+      .hero-image img:hover {
+        transform: rotate(0deg) scale(1.02);
+      }
+
+      /* Features Section */
+      .features {
+        background-color: var(--dark-bg);
+        color: white;
+        padding: 60px 5%;
+        text-align: center;
+      }
+
+      .features h2 {
+        margin-bottom: 40px;
+        font-size: 2rem;
+        color: var(--primary-blue);
+      }
+
+      .feature-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+      }
+
+      .feature-item {
+        padding: 20px;
+        border: 1px solid #333;
+        border-radius: 15px;
+        transition: background 0.3s;
+      }
+
+      .feature-item:hover {
+        background-color: #222;
+      }
+
+      .feature-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+      }
+
+      .feature-item h3 {
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #fff;
+        padding: 30px 5%;
+        text-align: center;
+        border-top: 1px solid #ddd;
+      }
+
+      .socials {
+        margin-bottom: 10px;
+        font-weight: 600;
+      }
+
+      .footer-tag {
+        font-family: "Caveat", cursive;
+        font-size: 1.5rem;
+        color: var(--accent-brown);
+      }
+
+      /* Responsive */
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        .hero {
+          text-align: center;
+          padding-top: 30px;
+        }
+        .price-tag {
+          justify-content: center;
+        }
+        .hero-image {
+          margin-top: 40px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">NGOPI REK <span>ngopirek.id</span></a>
+      <a
+        href="#pesan"
+        class="btn-order"
+        style="padding: 10px 25px; font-size: 0.9rem"
+        >Pesan Sekarang</a
+      >
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <span class="badge-new">NEW!</span>
+          <h1>KOPI SUSU <br /><span>GULA AREN</span></h1>
+          <div class="tagline">Creamy, Manis Alami, Bikin Nagih!</div>
+          <p>
+            Rasakan nostalgia dalam setiap tegukannya. Mood auto naik dengan
+            paduan kopi arabika pilihan, susu segar, dan manisnya gula aren asli
+            yang pas di lidah.
+          </p>
+
+          <div class="price-tag">
+            <span>Start from</span>
+            <span class="amount">10K</span>
+          </div>
+
+          <a href="#pesan" class="btn-order">Scan Here / Pesan Sekarang!</a>
+        </div>
+        <div class="hero-image">
+          <!-- Memanggil gambar yang telah Anda sediakan -->
+          <img
+            src="Picsart_26-06-24_11-22-51-689.jpg"
+            alt="Ngopi Rek Kopi Susu Gula Aren"
+          />
+        </div>
+      </section>
+
+      <section class="features">
+        <h2>Cocok Buat Moodmu 🤍</h2>
+        <div class="feature-grid">
+          <div class="feature-item">
+            <div class="feature-icon">☕</div>
+            <h3>Kopi Arabika</h3>
+            <p>Biji kopi pilihan dengan aroma memikat.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🥛</div>
+            <h3>Susu Segar</h3>
+            <p>Kualitas susu terbaik untuk tekstur yang lembut.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🥥</div>
+            <h3>Gula Aren Asli</h3>
+            <p>Manis alami yang tidak bikin eneg.</p>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">✨</div>
+            <h3>Smooth & Creamy</h3>
+            <p>Perpaduan tekstur sempurna di mulut.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="socials">Instagram | TikTok | GoFood : @ngopirek.id</div>
+      <div class="footer-tag">Tempat Rasa, Teman Cerita. 🤍</div>
+      <p style="margin-top: 10px; font-size: 0.8rem; color: #888">
+        © 2026 Ngopi Rek. All rights reserved.
+      </p>
+    </footer>
+  </body>
+</html>
